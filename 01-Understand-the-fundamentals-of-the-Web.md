@@ -228,11 +228,54 @@ PUT /users/1
 - 204 No Content
 - 404 Not Found
 
+### 4. PATCH — Partial update
 
+Purpose: Update part of a resource.
 
+- Key points
 
+   - Updates only specified fields
+   - More efficient than PUT for small changes
+   - Idempotency depends on implementation
+
+Example
+```bash
+PATCH /users/1
+```
+
+```json
+{
+  "email": "new@email.com"
+}
+```
+
+**Typical responses**
+
+- 200 OK
+- 204 No Content
+
+### 5. DELETE — Remove a resource
+
+Purpose: Delete a resource from the server.
+
+- Key points
+
+   - Idempotent
+   - Removes the resource permanently (or logically, depending on system)
+
+Example
+```bash
+DELETE /users/1
+```
+
+**Typical responses**
+
+- 200 OK
+- 204 No Content
+- 404 Not Found
 
 
 # Status codes (200 OK, 404 Not Found, 500 Internal Server Error)
 
 # Structure of a request: URL, headers, body, response
+
