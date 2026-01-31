@@ -121,6 +121,35 @@ Example:
 }
 ```
 
+### Stateless Protocol
+
+HTTP is stateless 🚫
+- That means:
+
+   - Each request is independent
+   - The server does not remember previous requests
+
+- To maintain state, we use:
+
+   - Cookies
+   - Sessions
+   - Tokens (JWT, OAuth)
+
+### HTTP vs HTTPS
+
+HTTP | HTTPS
+-- | --
+Not secure | Secure
+Data in plain text | Data encrypted
+Port 80 | Port 443
+Vulnerable to attacks | Uses SSL/TLS
+
+### HTTP Versions
+
+- HTTP/1.1 → Most common, text-based
+- HTTP/2 → Faster, binary, multiplexing
+- HTTP/3 → Uses QUIC (UDP), even faster & lower latency
+
 # Main methods: GET, POST, PUT, DELETE, PATCH
 
 # Status codes (200 OK, 404 Not Found, 500 Internal Server Error)
