@@ -1,5 +1,138 @@
 # What is HTTP (web protocol)
 
+HTTP stands for HyperText Transfer Protocol.
+It is the core protocol of the web, used for communication between a client (usually a web browser) and a server.
+
+In simple terms:\
+👉 HTTP defines how requests and responses are sent over the internet.
+
+When you open a website, HTTP is the “language” your browser uses to ask the server for data and receive it back.
+
+### How HTTP Works (Client–Server Model)
+
+HTTP follows a request–response model:
+
+- Client (Browser) sends an HTTP request
+
+- Server processes the request
+
+- Server sends back an HTTP response
+
+**Example:**
+
+- You type https://example.com
+
+- Browser sends an HTTP request to the server
+
+- Server responds with HTML, CSS, JS, images, etc.
+
+- Browser renders the page
+
+### HTTP Request
+
+An HTTP request contains:
+
+**1. Request Method**
+
+Defines what action the client wants to perform.
+
+Common methods:
+
+- GET → Retrieve data
+
+- POST → Send data (create resource)
+
+- PUT → Update a resource
+
+- PATCH → Partially update
+
+- DELETE → Remove a resource
+
+Example:
+
+```bash
+GET /users HTTP/1.1
+```
+
+**2. URL (Endpoint)**
+
+Specifies which resource is being accessed.
+
+```bash
+/users
+```
+
+**3. Headers**
+
+Metadata about the request.
+
+Examples:
+
+- Content-Type
+
+- Authorization
+
+- Accept
+
+- User-Agent
+
+Example:
+```bash
+Content-Type: application/json
+```
+
+**4. Body (Optional)**
+
+Used mainly with POST/PUT/PATCH to send data.
+
+Example:
+```json
+{
+  "name": "John",
+  "email": "john@email.com"
+}
+```
+
+### HTTP Response
+
+The server sends back a response with:
+
+**1. Status Code**
+
+Tells the result of the request.
+
+Common Status Codes
+
+- 200 OK → Success
+- 201 Created → Resource created
+- 204 No Content → Success, no body
+- 400 Bad Request → Client error
+- 401 Unauthorized → Not authenticated
+- 403 Forbidden → Not allowed
+- 404 Not Found → Resource doesn’t exist
+- 500 Internal Server Error → Server failure
+
+**2. Headers**
+
+Metadata about the response.
+
+Example:
+```pgsql
+Content-Type: application/json
+```
+
+**3. Body**
+
+The actual content returned (HTML, JSON, etc.).
+
+Example:
+```json
+{
+  "id": 1,
+  "name": "John"
+}
+```
+
 # Main methods: GET, POST, PUT, DELETE, PATCH
 
 # Status codes (200 OK, 404 Not Found, 500 Internal Server Error)
