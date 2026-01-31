@@ -13,19 +13,14 @@ When you open a website, HTTP is the “language” your browser uses to ask the
 HTTP follows a request–response model:
 
 - Client (Browser) sends an HTTP request
-
 - Server processes the request
-
 - Server sends back an HTTP response
 
 **Example:**
 
 - You type https://example.com
-
 - Browser sends an HTTP request to the server
-
 - Server responds with HTML, CSS, JS, images, etc.
-
 - Browser renders the page
 
 ### HTTP Request
@@ -39,13 +34,9 @@ Defines what action the client wants to perform.
 Common methods:
 
 - GET → Retrieve data
-
 - POST → Send data (create resource)
-
 - PUT → Update a resource
-
 - PATCH → Partially update
-
 - DELETE → Remove a resource
 
 Example:
@@ -69,11 +60,8 @@ Metadata about the request.
 Examples:
 
 - Content-Type
-
 - Authorization
-
 - Accept
-
 - User-Agent
 
 Example:
