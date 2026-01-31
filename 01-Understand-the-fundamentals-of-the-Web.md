@@ -152,6 +152,87 @@ Vulnerable to attacks | Uses SSL/TLS
 
 # Main methods: GET, POST, PUT, DELETE, PATCH
 
+HTTP methods (also called verbs) define what action the client wants to perform on a resource identified by a URL.
+
+### 1. GET — Retrieve data
+
+Purpose: Read or fetch data from the server.
+
+- Key points
+
+   - Does not change server state
+   - Idempotent (multiple calls → same result)
+   - No request body (by convention)
+   - Can be cached
+
+Example
+```bash
+GET /users/1
+```
+
+**Typical responses**
+
+- 200 OK
+- 404 Not Found
+
+### 2. POST — Create data
+
+Purpose: Create a new resource or submit data for processing.
+
+- Key points
+   - Not idempotent
+   - Sends data in the request body
+   - Each request may create a new resource
+
+Example
+```bash
+POST /users
+```
+
+```json
+{
+  "name": "John",
+  "email": "john@email.com"
+}
+```
+
+**Typical responses**
+
+- 201 Created
+- 400 Bad Request
+
+### 3. PUT — Update (replace) a resource
+
+Purpose: Update or replace an entire resource.
+
+- Key points
+   - Idempotent
+   - Replaces the full resource representation
+   - Missing fields may be overwritten or removed
+
+Example
+```bash
+PUT /users/1
+```
+
+```json
+{
+  "name": "John Doe",
+  "email": "john.doe@email.com"
+}
+```
+
+**Typical responses**
+
+- 200 OK
+- 204 No Content
+- 404 Not Found
+
+
+
+
+
+
 # Status codes (200 OK, 404 Not Found, 500 Internal Server Error)
 
 # Structure of a request: URL, headers, body, response
