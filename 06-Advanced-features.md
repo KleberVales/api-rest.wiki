@@ -134,6 +134,54 @@ This returns only:
 
 # API versioning (/v1/clients)
 
+### What Is API Versioning?
+
+API versioning is the practice of managing changes in an API without breaking existing clients.
+
+As APIs evolve (new fields, new rules, removed behavior), versioning ensures:
+
+- Old clients keep working
+- New clients can use improved versions
+- Changes are controlled and predictable
+
+### Why API Versioning Is Important
+
+Without versioning:
+
+- A breaking change can crash mobile apps or frontends
+- Consumers are forced to update immediately
+- Backward compatibility becomes unmanageable
+
+With versioning:
+
+- You evolve safely
+- You support multiple clients
+- You control deprecations
+
+### URL Versioning (Most Common)
+
+Example
+```bash
+/v1/clients
+/v2/clients
+```
+**How It Works**
+
+- Version is part of the URL
+- Each version represents a contract
+- Breaking changes go into a new version
+
+**Pros**
+
+- Very clear and explicit
+- Easy to understand and test
+- Widely used in REST APIs
+
+**Cons**
+
+- URL changes between versions
+- Code duplication if not managed well
+
 # HATEOAS (links within the answers)
 
 
