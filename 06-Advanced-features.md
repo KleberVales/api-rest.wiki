@@ -32,8 +32,108 @@ It defines permissions after the user is authenticated.
 
 ✅ Allowed or ❌ denied
 
+### JWT (JSON Web Token)
+
+What is JWT?
+
+JWT is a token-based authentication mechanism.
+
+After login, the server issues a signed token that the client sends with every request.
+
+**JWT Flow**
+
+- User logs in (username + password)
+- Server validates credentials
+- Server generates a JWT
+- Client stores the token
+- Client sends token in every request:
+```makefile
+Authorization: Bearer <token>
+```
+- Server validates the token and authorizes the request
+
+**JWT Structure**
+
+A JWT has three parts:
+```css
+Header.Payload.Signature
+```
+
+- Header → Algorithm & type
+- Payload → User data (claims)
+- Signature → Prevents tampering
+
+⚠️ JWT is signed, not encrypted (by default).
+
+**Why JWT Is Popular**
+
+- Stateless
+- Scales well
+- Perfect for REST APIs & microservices
+- No server-side session storage
+
+### OAuth 2.0
+
+What is OAuth2?
+
+OAuth 2.0 is an authorization framework, not an authentication protocol.
+
+It allows applications to:
+
+- Access resources
+- On behalf of a user
+- Without sharing credentials
+
+**OAuth2 Real-World Example**
+
+“Login with Google”
+
+- You authenticate with Google
+- Google authorizes access
+- App receives an access token
+- App uses token to access protected resources
+
 # Pagination and filters in endpoints
+
+When an API returns large amounts of data, pagination and filters help:
+
+- Improve performance
+- Reduce response size
+- Make data easier to consume
+- Avoid overloading the server and client
+
+**Pagination**
+
+What is Pagination?
+
+Pagination means returning data in small chunks (pages) instead of all records at once.
+
+Instead of returning 10,000 items, the API returns:
+
+- Page 1 → 20 items
+- Page 2 → 20 items
+- etc.
+
+**Filters**
+
+What Are Filters?
+
+Filters allow the client to narrow down results based on criteria.
+
+They are usually passed as query parameters.
+
+Example Filters
+```pgsql
+GET /users?status=ACTIVE&role=ADMIN
+```
+
+This returns only:
+
+- Active users
+- With admin role
 
 # API versioning (/v1/clients)
 
 # HATEOAS (links within the answers)
+
+
