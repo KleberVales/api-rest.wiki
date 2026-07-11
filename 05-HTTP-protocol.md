@@ -27,3 +27,7 @@ This is the website's unique address on the internet. It acts as an easy-to-reme
 This is the part that specifies a specific resource within the server, such as a page, a file, or a directory. 
 In your example, it points to a path called /test. However, the content of the page you submitted does not match this path.
 
+## 1.2 HTTP method
+
+
+
