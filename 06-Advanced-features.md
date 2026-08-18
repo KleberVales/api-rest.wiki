@@ -1,6 +1,36 @@
-# Authentication and authorization (JWT, OAuth2, Spring Security)
+# 1. Authentication and authorization (JWT, OAuth2, Spring Security)
 
-### Authentication and Authorization
+## 1.1 Authentication and Authorization
+## 1.2 JWT (JSON Web Token)
+## 1.3 OAuth 2.0
+
+# 2. Pagination and filters in endpoints
+
+# 3. API versioning (/v1/clients)
+
+## 3.1 What Is API Versioning?
+
+## 3.1 What Is API Versioning?
+## 3.2 Why API Versioning Is Important
+## 3.3 URL Versioning (Most Common)
+
+# 4. HATEOAS (links within the answers)
+
+## 4.1 Core Concept
+## 4.2 Example
+## 4.3 Benefits
+## 4.4 Key Takeaway
+
+
+---
+
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+---
+
+# 1. Authentication and authorization (JWT, OAuth2, Spring Security)
+
+## 1.1 Authentication and Authorization
 
 **Authentication ❓**
 
@@ -32,7 +62,7 @@ It defines permissions after the user is authenticated.
 
 ✅ Allowed or ❌ denied
 
-### JWT (JSON Web Token)
+## 1.2 JWT (JSON Web Token)
 
 What is JWT?
 
@@ -72,7 +102,7 @@ Header.Payload.Signature
 - Perfect for REST APIs & microservices
 - No server-side session storage
 
-### OAuth 2.0
+## 1.3 OAuth 2.0
 
 What is OAuth2?
 
@@ -93,7 +123,7 @@ It allows applications to:
 - App receives an access token
 - App uses token to access protected resources
 
-# Pagination and filters in endpoints
+# 2. Pagination and filters in endpoints
 
 When an API returns large amounts of data, pagination and filters help:
 
@@ -132,9 +162,9 @@ This returns only:
 - Active users
 - With admin role
 
-# API versioning (/v1/clients)
+# 3. API versioning (/v1/clients)
 
-### What Is API Versioning?
+## 3.1 What Is API Versioning?
 
 API versioning is the practice of managing changes in an API without breaking existing clients.
 
@@ -144,7 +174,7 @@ As APIs evolve (new fields, new rules, removed behavior), versioning ensures:
 - New clients can use improved versions
 - Changes are controlled and predictable
 
-### Why API Versioning Is Important
+## 3.2 Why API Versioning Is Important
 
 Without versioning:
 
@@ -158,7 +188,7 @@ With versioning:
 - You support multiple clients
 - You control deprecations
 
-### URL Versioning (Most Common)
+## 3.3 URL Versioning (Most Common)
 
 Example
 ```bash
@@ -182,17 +212,17 @@ Example
 - URL changes between versions
 - Code duplication if not managed well
 
-# HATEOAS (links within the answers)
+# 4. HATEOAS (links within the answers)
 
 HATEOAS (Hypermedia as the Engine of Application State) is a REST principle where API responses include links that guide the client on possible next actions, making APIs self-discoverable and reducing the need for hardcoded rules. In simple terms, the server tells the client what it can do next by embedding navigational links directly in the response.
 
-### Core Concept
+## 4.1 Core Concept
 
 - Definition: HATEOAS is a constraint of REST architecture introduced by Roy Fielding in 2000.
 - Purpose: It allows clients to interact with APIs dynamically, without prior knowledge of all endpoints.
 - Mechanism: Responses contain hypermedia links (like URLs) that describe valid next actions.
 
-### Example
+## 4.2 Example
 
 Imagine an API for managing users:
 
@@ -219,7 +249,7 @@ With HATEOAS
 }
 ```
 
-### Benefits
+## 4.3 Benefits
 
 Self-documenting APIs: Clients discover available actions directly from responses.
 
@@ -229,7 +259,7 @@ Flexibility: Servers can evolve without breaking clients.
 
 Consistency: Similar to how web browsers navigate pages via links.
 
-### Key Takeaway
+## 4.4 Key Takeaway
 
 HATEOAS makes REST APIs more intuitive, scalable, and resilient by embedding navigational links in responses. It transforms APIs into systems that guide clients step by step, much like how websites guide users through hyperlinks.
 
