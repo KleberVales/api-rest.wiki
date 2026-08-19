@@ -89,10 +89,10 @@ When possible, resources should be cached on either the client or server side. S
 
 Communication between client and server follows a fixed and standardized contract. It includes 4 sub-rules:
 
-a) Resource identification: Each resource is identified by a unique URL (not by the action).\
-b) Manipulation via representations: The client manipulates the resource through representations (JSON, XML), not the server's internal state.\
-c) Self-descriptive messages: Each message (request/response) contains metadata that explains how to process it.\
-d) HATEOAS (Hypermedia as the Engine of Application State) The server sends links in the response to indicate to the client what actions are possible to take next.
+**a) Resource identification:** Each resource is identified by a unique URL (not by the action).\
+**b) Manipulation via representations:** The client manipulates the resource through representations (JSON, XML), not the server's internal state.\
+**c) Self-descriptive messages:** Each message (request/response) contains metadata that explains how to process it.\
+**d) HATEOAS (Hypermedia as the Engine of Application State)** The server sends links in the response to indicate to the client what actions are possible to take next.
 
 ## 2.5 Layered system architecture
 
